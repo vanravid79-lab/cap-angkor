@@ -23,11 +23,16 @@
            DESIGN TOKENS
         ========================================================= */
         :root {
-            --page-w: 800px;
+            --page-w: 640px;
             --ad-bg: #000;
             --font: 'Kantumruy Pro', Arial, sans-serif;
             --ad-gold: #f6c544;
             --ad-gold-deep: #d99a0b;
+        }
+
+        html {
+            min-height: 100%;
+            scroll-behavior: smooth;
         }
 
         * {
@@ -38,6 +43,8 @@
             font-family: var(--font);
             margin: 0;
             background: #f0f2f5;
+            min-height: 100vh;
+            min-height: 100svh;
         }
 
         /* =========================================================
@@ -50,6 +57,8 @@
             background: #fff;
             box-shadow: 0 0 15px rgba(0, 0, 0, .05);
             position: relative;
+            min-height: 100vh;
+            min-height: 100svh;
         }
 
         header {
@@ -965,6 +974,10 @@
 
         @media (prefers-reduced-motion: reduce) {
 
+            html {
+                scroll-behavior: auto;
+            }
+
             .ad-bottle-wrap,
             .popped-cap.is-popped,
             .pry-hand,
@@ -1014,7 +1027,7 @@
         /* =========================================================
            MOBILE
         ========================================================= */
-        @media (max-width: 600px) {
+        @media (max-width: 640px) {
             header h1 {
                 font-size: 23px;
             }
